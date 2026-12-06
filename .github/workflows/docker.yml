@@ -1,0 +1,35 @@
+name: Docker Web Server CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Build Docker image
+        run: docker build -t my-webserver:${{ github.sha }} .
+
+      - name: Start web server container
+        run: docker run -d --rm --name my-website -p 8080:80 my-webserver:${{ github.sha }}
+
+      - name: Check web server response
+        run: |
+          for attempt in {1..10}; do
+            if curl --fail --silent http://localhost:8080 > /dev/null; then
+              echo "Web server responded successfully."
+              exit 0
+            fi
+            sleep 2
+          done
+          docker logs my-website
+          exit 1
