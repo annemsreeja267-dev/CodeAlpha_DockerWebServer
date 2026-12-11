@@ -4,7 +4,7 @@ A static Nginx website packaged as a Docker image. This project demonstrates loc
 
 ## Overview
 
-The site contains one HTML page with the message **Hello from Docker!**. The Dockerfile copies it into the Nginx Alpine image. The web server listens on port 80 inside the container.
+The site serves a project-specific Nginx status page with the heading **CodeAlpha Docker Web Server is running**. The Dockerfile copies it into the Nginx Alpine image, which listens on port 80 inside the container.
 
 The repository supports two CI paths:
 - GitHub Actions builds and checks the container.
@@ -60,11 +60,12 @@ App Service pulls the private ACR image using its system-assigned managed identi
 Install Docker Desktop or Docker Engine, start it, then run these commands from the repository folder:
 
 ~~~powershell
-docker build -t my-webserver .
+docker rm -f my-website
+docker build --no-cache -t my-webserver .
 docker run -d --name my-website -p 8080:80 my-webserver
 ~~~
 
-Open [http://localhost:8080](http://localhost:8080). You should see **Hello from Docker!**.
+Open [http://localhost:8080](http://localhost:8080). You should see **CodeAlpha Docker Web Server is running**. The remove command clears the old named container so port 8080 serves the rebuilt image.
 
 Useful container commands:
 
