@@ -1,1 +1,45 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Docker Web Server</title><style>body{--a:#15b8a6;--bg:#081a24;margin:0;background:var(--bg);color:#f5f4f8;font:16px/1.6 system-ui,sans-serif}main{max-width:920px;margin:0 auto;padding:46px 24px}header{margin-bottom:28px}.eyebrow,small{color:#aeb5c5;font-size:12px;letter-spacing:.1em}h1{font-size:34px;margin:8px 0}h2{font-size:26px;margin:6px 0}p{color:#c6cada}.repo{color:var(--a)}a{color:var(--a)}.badge{display:inline-block;color:var(--a);border:1px solid var(--a);border-radius:30px;padding:5px 11px;font-size:12px}.hero,.grid,.steps,.terminal,.java-info,.starter,.readme,.rag-head,.enterprise-head,.search,.answer,.sources,.policy-list,.agents,.callout{background:#ffffff10;border:1px solid #ffffff20;border-radius:14px;padding:20px;margin:14px 0}.hero{display:flex;align-items:center;gap:24px}.orb{border-radius:50%;width:76px;height:76px;background:var(--a);color:#07161c;display:grid;place-items:center;font-size:38px;font-weight:800}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.grid article{padding:12px}.grid strong,.grid small{display:block}.steps{display:flex;align-items:center;justify-content:space-between;gap:12px}.steps div{display:grid;gap:5px}.steps b{color:var(--a)}button{background:var(--a);color:#111;border:0;border-radius:8px;padding:10px 15px;font-weight:700;cursor:pointer}input{background:#090d16;color:white;border:1px solid #ffffff40;border-radius:8px;padding:12px;min-width:280px}.counter{display:flex;align-items:center;gap:22px;margin:24px 0}.counter strong{font-size:48px}.readme{font-family:ui-monospace,monospace}.readme li{margin:8px 0}.search{display:flex;gap:10px}.answer{min-height:44px}.sources,.policy-list{display:flex;gap:10px;flex-wrap:wrap}.sources span,.policy-list div{border:1px solid #ffffff25;border-radius:8px;padding:8px 12px}.policy-list div{display:grid;min-width:150px}.policy-list small{letter-spacing:0}.terminal{padding:0;overflow:hidden}.termbar{background:#302b24;padding:12px}.termbar i{display:inline-block;background:#f27b72;width:10px;height:10px;border-radius:50%;margin-right:6px}.termbar span{margin-left:10px;color:#ddd}pre{padding:18px;color:#a5f3b8;font-size:16px}.agents>div{display:flex;align-items:center;gap:14px;padding:16px;border-bottom:1px solid #ffffff20}.agents section{display:grid;flex:1}.agents small{letter-spacing:0}.agents strong{font-size:12px;color:var(--a)}.dot{width:11px;height:11px;border-radius:50%}.offline{background:#ff626c}.waiting{background:#e7ae4c}.callout{border-color:var(--a)}.disclaimer{display:block;margin:20px 0}footer{margin-top:40px;border-top:1px solid #ffffff25;padding-top:18px}footer nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}footer nav a{color:#ddd;text-decoration:none;background:#ffffff12;padding:6px 9px;border-radius:6px;font-size:12px}footer nav small{font-size:10px;letter-spacing:0}.status{color:var(--a)}@media(max-width:680px){.grid{grid-template-columns:1fr}.steps{align-items:flex-start;flex-direction:column}.search{flex-direction:column}.search input{min-width:0}}</style></head><body><main><header><div class="eyebrow">LOCAL PREVIEW · Run: node serve-local.js</div><h1>Docker Web Server</h1><a class="repo" href="https://github.com/annemsreeja267-dev/CodeAlpha_DockerWebServer" target="_blank" rel="noopener">View GitHub repo ↗</a></header><div class="hero"><div class="orb">N</div><div><div class="eyebrow">NGINX WEB SERVER</div><h2>Hello from Docker!</h2><p>A static website served locally for the Docker web-server project.</p></div></div><div class="grid"><article><small>SERVER</small><strong>Nginx</strong><p>Static HTML delivery</p></article><article><small>LOCAL ADDRESS</small><strong>localhost:8080</strong><p>Open from this computer</p></article><article><small>PROJECT</small><strong>Docker Web Server</strong><p>CodeAlpha project preview</p></article></div></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CodeAlpha Docker Web Server</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, system-ui, sans-serif; background: #081a24; color: #eef8fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+    main { width: min(760px, 100%); }
+    .tag { color: #55e4d1; text-transform: uppercase; letter-spacing: .14em; font-size: 12px; font-weight: 700; }
+    h1 { font-size: clamp(32px, 6vw, 58px); line-height: 1.06; margin: 18px 0; }
+    p { color: #afc6ce; line-height: 1.7; }
+    .status { margin: 30px 0; padding: 22px; border: 1px solid #205164; border-radius: 16px; background: #0d2935; }
+    .online { color: #55e4d1; font-weight: 700; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .grid div { padding: 16px; border-radius: 12px; background: #102d39; }
+    .grid small { display: block; color: #83aab7; margin-bottom: 8px; }
+    code { color: #b4fff1; }
+    @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="tag">CodeAlpha · Docker Project</span>
+    <h1>CodeAlpha Docker Web Server is running</h1>
+    <p>This project-specific page is being served by Nginx from the Docker image. It replaces the shared repository-link page.</p>
+    <section class="status">
+      <div class="online">● Web server page loaded successfully</div>
+      <p>Request: <code>GET /</code> · Container HTTP port: <code>80</code></p>
+      <p id="result">Checking the current page response…</p>
+    </section>
+    <section class="grid">
+      <div><small>WEB SERVER</small><strong>Nginx Alpine</strong></div>
+      <div><small>CONTAINER PORT</small><strong>80</strong></div>
+      <div><small>LOCAL ADDRESS</small><strong>localhost:8080</strong></div>
+    </section>
+  </main>
+  <script>
+    fetch('/').then(r => { document.querySelector('#result').textContent = 'HTTP response: ' + r.status + (r.ok ? ' · OK' : ' · check the container'); })
+      .catch(() => { document.querySelector('#result').textContent = 'Page loaded; response check unavailable in this browser.'; });
+  </script>
+</body>
+</html>
