@@ -25,7 +25,7 @@ jobs:
       - name: Check web server response
         run: |
           for attempt in {1..10}; do
-            if curl --fail --silent http://localhost:8080 > /dev/null; then
+            if curl --fail --silent http://localhost:8080 | grep --quiet --fixed-strings "CodeAlpha Docker Web Server is running"; then
               echo "Web server responded successfully."
               exit 0
             fi
